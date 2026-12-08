@@ -1,0 +1,14 @@
+# Собранные бинарники
+*_asan
+*.exe
+*.out
+01_overflow
+02_uaf
+# .NET
+bin/
+obj/
+# Python
+__pycache__/
+*.so
+*.pyd
+build/
